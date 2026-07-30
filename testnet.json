@@ -1,10 +1,10 @@
 {
   "repo": {
-    "channel": "testnet",
-    "lastUpdated": "2026-07-06T01:19:30Z",
-    "id": "official",
     "maintainer": "Maintainer",
+    "channel": "testnet",
     "url_template": "",
+    "lastUpdated": "2026-07-31T05:24:14Z",
+    "id": "official",
     "name": "ROMs Official Registry",
     "schemaVersion": "1.1.1"
   },

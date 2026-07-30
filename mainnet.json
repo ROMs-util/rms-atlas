@@ -1,10 +1,10 @@
 {
   "repo": {
-    "channel": "mainnet",
-    "lastUpdated": "2026-07-06T01:19:30Z",
-    "id": "official",
     "maintainer": "Maintainer",
+    "channel": "mainnet",
     "url_template": "",
+    "lastUpdated": "2026-07-31T05:24:14Z",
+    "id": "official",
     "name": "ROMs Official Registry",
     "schemaVersion": "1.1.1"
   },
@@ -215,6 +215,40 @@
       "downloadUrl": "https://github.com/ROMs-util/roms-testnet/releases/download/latest/hook-manifest-1.0.0.rms",
       "architecture": "all",
       "dependencies": {}
+    },
+    {
+      "name": "moonpay",
+      "version": "1.0.0",
+      "description": "a checkout service (via PayBox) for buying crypto with a card, delivered straight to your connected wallet.",
+      "author": "ROMs-util Lab",
+      "filename": "moonpay-1.0.0.rms",
+      "sha256": "AB8AE5463EAAB70DE8382CE59C534C49713F2A33C766F8CD21C8E9CCA42ECF76",
+      "size": 585,
+      "priority": 100,
+      "downloadUrl": "https://github.com/ROMs-util/roms-testnet/releases/download/latest/moonpay-1.0.0.rms",
+      "architecture": "all",
+      "dependencies": {
+        "packages": [
+          "chain-c"
+        ]
+      }
+    },
+    {
+      "name": "paybox",
+      "version": "1.0.0",
+      "description": "MCP connector that lets an AI model manage your crypto",
+      "author": "ROMs-util Lab",
+      "filename": "paybox-1.0.0.rms",
+      "sha256": "34D7EA633C9067984ACAD8154B6437EB3EF25F8C485F1842F2C7B951E9BF3EB8",
+      "size": 550,
+      "priority": 100,
+      "downloadUrl": "https://github.com/ROMs-util/roms-testnet/releases/download/latest/paybox-1.0.0.rms",
+      "architecture": "all",
+      "dependencies": {
+        "packages": [
+          "moonpay"
+        ]
+      }
     },
     {
       "name": "pivot-v1",
