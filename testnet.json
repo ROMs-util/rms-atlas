@@ -3,7 +3,7 @@
                  "id":  "official",
                  "name":  "ROMs Official Registry",
                  "channel":  "testnet",
-                 "lastUpdated":  "2026-09-06T12:45:15Z",
+                 "lastUpdated":  "2026-09-06T17:26:48Z",
                  "maintainer":  "Maintainer",
                  "schemaVersion":  "1.1.1",
                  "url_template":  ""
@@ -52,6 +52,23 @@
                                                              "powershell":  "5.1",
                                                              "privileges":  "Administrator"
                                                          }
+                                          }
+                     },
+                     {
+                         "name":  "virustotal-cli",
+                         "version":  "0.1.1-beta.1",
+                         "description":  "Standalone VirusTotal CLI App for the ROMs-util ecosystem",
+                         "author":  "rrkroms",
+                         "filename":  "virustotal-cli-0.1.1-beta.1.rms",
+                         "sha256":  "8351A825997E57C4044CC38C4689F3DE8CDACAE07C3DD288A8E5140D34EF4178",
+                         "size":  13054,
+                         "priority":  100,
+                         "downloadUrl":  "https://github.com/rrkroms/vt/releases/download/v0.1.1-beta.1/virustotal-cli-0.1.1-beta.1.rms",
+                         "architecture":  "all",
+                         "dependencies":  {
+                                              "packages":  [
+
+                                                           ]
                                           }
                      },
                      {
