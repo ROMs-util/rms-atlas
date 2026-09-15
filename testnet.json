@@ -3,7 +3,7 @@
                  "id":  "official",
                  "name":  "ROMs Official Registry",
                  "channel":  "testnet",
-                 "lastUpdated":  "2026-09-06T17:26:48Z",
+                 "lastUpdated":  "2026-09-15T14:26:25Z",
                  "maintainer":  "Maintainer",
                  "schemaVersion":  "1.1.1",
                  "url_template":  ""
@@ -119,6 +119,23 @@
                          "dependencies":  {
                                               "packages":  [
                                                                "rmspkg:0.1.0-alpha"
+                                                           ]
+                                          }
+                     },
+                     {
+                         "name":  "rmspkg",
+                         "version":  "0.2.0-alpha",
+                         "description":  "The ROMs-util Standalone Package Engine",
+                         "author":  "rrkroms",
+                         "filename":  "rmspkg-0.2.0-alpha.rms",
+                         "sha256":  "76BD47865D58B495B9D53464486ACD435AEFAE5E329BC44B5C59EC061E85E019",
+                         "size":  21792,
+                         "priority":  100,
+                         "downloadUrl":  "https://github.com/ROMs-util/rmspkg/releases/download/v0.2.0-alpha/rmspkg-0.2.0-alpha.rms",
+                         "architecture":  "all",
+                         "dependencies":  {
+                                              "packages":  [
+                                                               "roms:^0.10.0-beta"
                                                            ]
                                           }
                      },
