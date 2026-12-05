@@ -3,7 +3,7 @@
                  "id":  "official",
                  "name":  "ROMs Official Registry",
                  "channel":  "testnet",
-                 "lastUpdated":  "2026-09-20T07:26:56Z",
+                 "lastUpdated":  "2026-12-05T22:22:50Z",
                  "maintainer":  "Maintainer",
                  "schemaVersion":  "1.1.1",
                  "url_template":  ""
@@ -68,6 +68,23 @@
                          "dependencies":  {
                                               "packages":  [
 
+                                                           ]
+                                          }
+                     },
+                     {
+                         "name":  "roms",
+                         "version":  "0.10.1-beta.3",
+                         "description":  "The ROMs-util High-level Package Manager",
+                         "author":  "rrkroms",
+                         "filename":  "roms-0.10.1-beta.3.rms",
+                         "sha256":  "9D15D675091B387135899CC54A29F2248A78C63CA6A46CF72B59BB18C8D13BCB",
+                         "size":  38018,
+                         "priority":  100,
+                         "downloadUrl":  "https://github.com/ROMs-util/roms/releases/download/v0.10.1-beta.3/roms-0.10.1-beta.3.rms",
+                         "architecture":  "all",
+                         "dependencies":  {
+                                              "packages":  [
+                                                               "rmspkg:^0.1.0-beta"
                                                            ]
                                           }
                      },
